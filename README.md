@@ -15,3 +15,10 @@ An interactive Sales Data Dashboard designed to visualize sales performance, ana
 Shaik Ghowsevul Bhasher
 B.Tech Computer Science
 Andhra University
+## Project Screenshots
+
+### Dashboard Screenshot 1
+![Sales Dashboard](Screenshot%202026-05-09%20194542.jpg)
+
+### Dashboard Screenshot 2
+![Sales Dashboard](Screenshot%202026-05-09%20194635.jpg)
